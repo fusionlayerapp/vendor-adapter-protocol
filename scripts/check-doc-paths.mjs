@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// CI guard (fusionlayerapp/adapter-protocol#19): every repo-relative path referenced
+// CI guard (fusionlayerapp/vendor-adapter-protocol#19): every repo-relative path referenced
 // inside a fenced code sample in docs/*.md must exist in this repo. Catches the exact
 // defect this issue reported -- docs pointing at a `src/` directory that was removed.
 //

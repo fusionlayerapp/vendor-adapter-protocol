@@ -22,7 +22,8 @@ terms below:
    Restrictions & Reservations:
      - No Derivative Standards: You may not publish modified versions
        of the Specification under the "FusionLayer", "Inkfold",
-       "UACP", "AAP", "FLP", "Capture-Manifest", "Adapter Protocol",
+       "UACP", "AAP", "VAP", "FLP", "Capture-Manifest",
+       "Vendor Adapter Protocol",
        or confusingly similar names without prior written permission
        from FusionLayer.
      - Proprietary Engine Reserved: Publication of this Specification

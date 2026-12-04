@@ -1,6 +1,6 @@
-# AI Adapter Protocol — Conformance
+# Vendor Adapter Protocol — Conformance
 
-This document defines the three conformance levels for AAP v1.0.0, the checks required at each level, and how to run the conformance harness.
+This document defines the three conformance levels for VAP v1.0.0, the checks required at each level, and how to run the conformance harness.
 
 ---
 

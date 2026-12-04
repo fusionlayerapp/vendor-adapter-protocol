@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// AI Adapter Protocol — Conformance Harness
+// Vendor Adapter Protocol — Conformance Harness
 // Usage:
 //   node conformance/validate.js              — L1 static schema validation
 //   node conformance/validate.js --l2 [--adapter <path>]  — L2 mock-vendor harness
@@ -22,10 +22,10 @@ const VECTORS_DIR = path.join(REPO_ROOT, 'conformance', 'vectors')
 const INVALID_DIR = path.join(VECTORS_DIR, 'invalid')
 
 const SCHEMA_MAP = {
-  request: 'https://hn2.github.io/adapter-protocol/schema/1.0.0/request',
-  response: 'https://hn2.github.io/adapter-protocol/schema/1.0.0/response',
-  chunk: 'https://hn2.github.io/adapter-protocol/schema/1.0.0/chunk',
-  capabilities: 'https://hn2.github.io/adapter-protocol/schema/1.0.0/capabilities',
+  request: 'https://fusionlayerapp.github.io/vendor-adapter-protocol/schema/1.0.0/request',
+  response: 'https://fusionlayerapp.github.io/vendor-adapter-protocol/schema/1.0.0/response',
+  chunk: 'https://fusionlayerapp.github.io/vendor-adapter-protocol/schema/1.0.0/chunk',
+  capabilities: 'https://fusionlayerapp.github.io/vendor-adapter-protocol/schema/1.0.0/capabilities',
 }
 
 const RESPONSE_SCHEMA_ID = SCHEMA_MAP.response
@@ -131,7 +131,7 @@ function runL1() {
 
 // ---------- L2 harness ----------
 
-// Reference in-process adapter that wraps the fetch-based AAP interface.
+// Reference in-process adapter that wraps the fetch-based VAP interface.
 // When --adapter is provided, load and use that adapter. Otherwise use the
 // built-in reference adapter that speaks OpenAI-compatible JSON.
 function makeReferenceAdapter(baseURL, apiKey) {

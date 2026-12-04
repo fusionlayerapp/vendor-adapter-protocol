@@ -27,7 +27,7 @@ async function loadAdapter(vendorId, adaptersDir) {
 
 /**
  * Returns call(), stream(), and healthCheck() from an adapter module,
- * normalized to the AAP v1.0.0 interface.
+ * normalized to the VAP v1.0.0 interface.
  */
 function normalizeAdapter(mod) {
   if (typeof mod.call !== 'function') throw new Error(`Adapter missing call() export`)

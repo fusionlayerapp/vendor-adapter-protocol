@@ -6,7 +6,7 @@
 
 **Adapter source location:** `packages/server/src/adapters/openrouter.js` (re-exports from `openai.js`)
 **Repository:** hn2/fusionlayer (private)
-**AAP version conformed to:** v1.0.0
+**VAP version conformed to:** v1.0.0
 **Levels claimed:** L1, L2
 
 ## Levels Passed
@@ -55,7 +55,7 @@ The FusionLayer adapter itself was NOT wired through the L2 harness because:
 
 | Deviation | Severity | Rationale |
 |-----------|----------|-----------|
-| `capabilities` is an object, not an array | Low | FusionLayer's internal capability map `{ streaming: true, ... }` differs from AAP's `["streaming", ...]` array. Engine converts internally. Still true as of 2026-11-11 (unlike anthropic/google/openai, which now export arrays). |
+| `capabilities` is an object, not an array | Low | FusionLayer's internal capability map `{ streaming: true, ... }` differs from VAP's `["streaming", ...]` array. Engine converts internally. Still true as of 2026-11-11 (unlike anthropic/google/openai, which now export arrays). |
 | `call()` signature is `{ modelName, messages, baseUrl, ... }` not `AdapterRequest` | Medium | FusionLayer uses `modelName` (not `model`) and passes `baseUrl` explicitly. Adapter is wrapped by the engine before use. |
 | No typed error codes (`err.code`) | Medium | Adapter throws raw `Error` with HTTP status in message. Engine normalizes at call site. |
 | Response uses `cost_usd` not `costUsd` | Low | Camel case divergence. Engine normalizes field name. |

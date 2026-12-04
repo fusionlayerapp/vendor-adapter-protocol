@@ -6,7 +6,7 @@
 
 **Adapter source location:** `packages/server/src/adapters/anthropic.js`
 **Repository:** hn2/fusionlayer (private)
-**AAP version conformed to:** v1.0.0
+**VAP version conformed to:** v1.0.0
 **Levels claimed:** L1
 
 ## Levels Passed
@@ -18,7 +18,7 @@ The adapter exports `vendorId: "anthropic"`, `capabilities` (array), `call` (fun
 | Check | Result | Notes |
 |-------|--------|-------|
 | vendorId in KNOWN\_VENDORS | PASS | `anthropic` |
-| capabilities declared | PASS | exported as an array of strings, matching AAP's shape |
+| capabilities declared | PASS | exported as an array of strings, matching VAP's shape |
 | call is a function | PASS | |
 | healthCheck is a function | PASS | `anthropic.js:91` |
 | stream is a function (streaming declared) | PASS | |
@@ -31,11 +31,11 @@ L2 not claimed. The Anthropic adapter reads `ANTHROPIC_API_KEY` from `process.en
 
 | Deviation | Severity | Rationale |
 |-----------|----------|-----------|
-| API key from env var, not request | High | `call()` reads `process.env.ANTHROPIC_API_KEY` directly. AAP requires `apiKey` on `AdapterRequest`. Follow-up: hn2/fusionlayer — refactor to accept apiKey from request parameter. |
+| API key from env var, not request | High | `call()` reads `process.env.ANTHROPIC_API_KEY` directly. VAP requires `apiKey` on `AdapterRequest`. Follow-up: hn2/fusionlayer — refactor to accept apiKey from request parameter. |
 | `call()` signature is `{ modelName, messages, ... }` not `AdapterRequest` | Medium | Same as OpenRouter adapter. |
 | No typed error codes (`err.code`) | Medium | Adapter throws raw `Error` with HTTP status in message. |
 | Response uses `cost_usd` not `costUsd` | Low | Field name divergence. |
-| `thinking` capability maps to `reasoning_effort` in AAP | Low | FusionLayer uses `thinking: true` where AAP specifies `reasoning_effort`. |
+| `thinking` capability maps to `reasoning_effort` in VAP | Low | FusionLayer uses `thinking: true` where VAP specifies `reasoning_effort`. |
 
 **Resolved since 2026-05:** `healthCheck()` is now implemented (`anthropic.js:91`); `capabilities` is now exported as an array, not an object.
 

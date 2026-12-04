@@ -1,6 +1,6 @@
 # API Key Injection Standard
 
-This document defines how AAP-conformant adapters MUST read and handle API keys. The goal is to prevent keys from appearing in logs, stack traces, or request parameters.
+This document defines how VAP-conformant adapters MUST read and handle API keys. The goal is to prevent keys from appearing in logs, stack traces, or request parameters.
 
 ---
 

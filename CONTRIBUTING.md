@@ -1,4 +1,4 @@
-# Contributing to the AI Adapter Protocol
+# Contributing to the Vendor Adapter Protocol
 
 ## Workflow
 
