@@ -1,7 +1,7 @@
 # L3 Live-API Test Procedure
 
 **Issue:** hn2/adapter-protocol#8  
-**Status:** Normative
+Status: procedure draft. The L3 runner is not part of this repository yet. The commands below show the planned interface.
 
 ---
 
@@ -24,7 +24,7 @@ L3 conformance tests verify adapters against real vendor APIs. They are not run 
 
 ## Running L3 Tests
 
-```bash
+```text planned
 # Single adapter
 node conformance/harness/l3.js --adapter anthropic --api-key $ANTHROPIC_API_KEY
 
@@ -154,9 +154,9 @@ Exit code 0 = all L3 tests passed. Exit code 1 = one or more failures.
 
 ## CI Integration (Optional)
 
-To run L3 in CI with GitHub Actions, create a workflow with secrets:
+To run L3 in CI with GitHub Actions, create a workflow with secrets (planned interface):
 
-```yaml
+```text planned
 - name: Run L3 conformance (Anthropic)
   env:
     ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
