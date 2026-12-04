@@ -17,7 +17,7 @@ Every AI provider — OpenAI, Anthropic, Google, xAI, DeepSeek, local models —
 - **One shape** for OpenAI, Anthropic, Google, xAI, DeepSeek, Ollama, OpenRouter, and custom adapters.
 - **Capability manifest** so routers know what each provider supports before making a call.
 - **Normalized error taxonomy** — no more raw vendor exceptions leaking through abstraction layers.
-- **Versioned with a conformance harness** — three levels (L1 static, L2 mocked, L3 live).
+- **Versioned with a conformance harness** — three levels (L1 static, L2 mocked, L3 live). L1 and L2 are runnable from this repository; L3 is a documented procedure without a runner.
 
 ---
 
