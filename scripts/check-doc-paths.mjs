@@ -45,7 +45,7 @@ export function findBrokenDocPaths(repoRoot = REPO_ROOT) {
       for (const m of block.matchAll(PATH_RE)) {
         const rel = m[0].replace(/^\.\//, '')
         if (!existsSync(join(repoRoot, rel))) {
-          problems.push(`${file}: references missing path `${m[0]}``)
+          problems.push(`${file}: references missing path "${m[0]}"`)
         }
       }
     }
