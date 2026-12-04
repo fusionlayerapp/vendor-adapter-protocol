@@ -1,10 +1,10 @@
-# AI Adapter Protocol — Governance
+# Vendor Adapter Protocol — Governance
 
-This document describes how the AI Adapter Protocol (AAP) is maintained, how changes are proposed and accepted, and how decisions are made until community governance is established.
+This document describes how the Vendor Adapter Protocol (VAP) is maintained, how changes are proposed and accepted, and how decisions are made until community governance is established.
 
 ## 1. Stewardship
 
-AAP was drafted by the FusionLayer team and is currently stewarded by them until the public repository opens to external contribution. Stewardship means:
+VAP was drafted by the FusionLayer team and is currently stewarded by them until the public repository opens to external contribution. Stewardship means:
 
 - Accepting and reviewing pull requests.
 - Publishing releases and maintaining the conformance registry.
@@ -22,7 +22,7 @@ Every change lands through a pull request. Changes are categorized as:
 
 ## 3. Versioning
 
-AAP follows [Semantic Versioning 2.0.0](https://semver.org).
+VAP follows [Semantic Versioning 2.0.0](https://semver.org).
 
 - **MAJOR** — breaking changes (see spec §9).
 - **MINOR** — additive, backward-compatible.
@@ -51,7 +51,7 @@ These guarantees begin at v1.0.0. Pre-1.0 drafts may break compatibility on mino
 - Schemas (`schema/*.json`), test vectors (`conformance/vectors/`), and any reference code are licensed under the MIT License.
 - See `LICENSE` for full text.
 - Contributors certify that they have the right to contribute under these licenses (the [Developer Certificate of Origin](https://developercertificate.org) applies to all PRs; sign commits with `git commit -s`).
-- The steward and contributors make **no patent claims** against conforming implementations of AAP. This is a non-assertion, not a grant — if the spec incorporates prior third-party IP, that will be disclosed in a dedicated NOTICE file before inclusion.
+- The steward and contributors make **no patent claims** against conforming implementations of VAP. This is a non-assertion, not a grant — if the spec incorporates prior third-party IP, that will be disclosed in a dedicated NOTICE file before inclusion.
 
 ## 6. Security Issues
 
@@ -67,11 +67,11 @@ Changes to `GOVERNANCE.md` follow the "breaking" process in §2 — because gove
 
 ## 8. Capability Namespace Governance
 
-This section governs how capabilities are named, registered, and resolved across AAP adapters. See also [`CAPABILITY-REGISTRY.md`](CAPABILITY-REGISTRY.md) for the canonical list.
+This section governs how capabilities are named, registered, and resolved across VAP adapters. See also [`CAPABILITY-REGISTRY.md`](CAPABILITY-REGISTRY.md) for the canonical list.
 
 ### §8.1 Reserved Namespaces
 
-- `core.*` — reserved for AAP core. Only spec updates (via the breaking or additive process in §2) may add entries. No external registration is permitted.
+- `core.*` — reserved for VAP core. Only spec updates (via the breaking or additive process in §2) may add entries. No external registration is permitted.
 - `<vendor>.*` where `<vendor>` is the lowercased reverse-domain of a recognized AI provider (e.g., `com.anthropic.*`, `com.openai.*`, `com.google.*`, `ai.openrouter.*`). Owned by the named vendor. Adapter authors implementing those vendors MAY use those names without registration. Authors representing other organizations MUST NOT claim these namespaces.
 - All other reverse-domain namespaces require registration (see §8.2).
 
@@ -103,7 +103,7 @@ Status transitions are PR-based. Only `experimental → stable` requires explici
 ### §8.4 Conflict Resolution
 
 - Two PRs registering the same name: first-merged wins. The second author must rename or claim a sub-namespace.
-- A registered capability that overlaps with a later AAP core feature: the registry entry is marked `deprecated` with a pointer to the core feature. The core feature takes precedence.
+- A registered capability that overlaps with a later VAP core feature: the registry entry is marked `deprecated` with a pointer to the core feature. The core feature takes precedence.
 
 ### §8.5 Discovery
 

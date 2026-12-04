@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://hn2.github.io/adapter-protocol/schema/1.0.0/response",
+  "$id": "https://fusionlayerapp.github.io/vendor-adapter-protocol/schema/1.0.0/response",
   "title": "AdapterResponse",
   "description": "Response object returned by VendorAdapter.call().",
   "type": "object",

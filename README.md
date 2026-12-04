@@ -1,18 +1,18 @@
-# AI Adapter Protocol (AAP)
+# Vendor Adapter Protocol (VAP)
 
 > **Status:** v1.0.0 — stable. Extracted from [hn2/fusionlayer](https://github.com/hn2/fusionlayer) and frozen here as the public spec.
 
-The AI Adapter Protocol is an open specification for normalizing AI provider APIs — commercial vendors, local models, federation layers, and bring-your-own adapters — into a single canonical request/response shape. It enables tools to route across providers without per-vendor code, and lets implementers self-certify conformance.
+The Vendor Adapter Protocol is an open specification for normalizing AI provider APIs — commercial vendors, local models, federation layers, and bring-your-own adapters — into a single canonical request/response shape. It enables tools to route across providers without per-vendor code, and lets implementers self-certify conformance.
 
 ---
 
 ## Problem
 
-Every AI provider — OpenAI, Anthropic, Google, xAI, DeepSeek, local models — ships a different request/response shape, a different streaming protocol, and a different error taxonomy. Code that talks to more than one provider fills up with `if (vendor === 'openai')` branches that duplicate retry, error-mapping and cost-accounting logic per vendor, and that logic has to be re-derived for every new provider. AAP fixes this by defining one canonical `AdapterRequest` / `AdapterResponse` / `AdapterChunk` shape (see Schemas below) that every vendor adapter normalizes into, so callers write against one interface regardless of which provider answers the call.
+Every AI provider — OpenAI, Anthropic, Google, xAI, DeepSeek, local models — ships a different request/response shape, a different streaming protocol, and a different error taxonomy. Code that talks to more than one provider fills up with `if (vendor === 'openai')` branches that duplicate retry, error-mapping and cost-accounting logic per vendor, and that logic has to be re-derived for every new provider. VAP fixes this by defining one canonical `AdapterRequest` / `AdapterResponse` / `AdapterChunk` shape (see Schemas below) that every vendor adapter normalizes into, so callers write against one interface regardless of which provider answers the call.
 
 ---
 
-## Why AAP
+## Why VAP
 
 - **One shape** for OpenAI, Anthropic, Google, xAI, DeepSeek, Ollama, OpenRouter, and custom adapters.
 - **Capability manifest** so routers know what each provider supports before making a call.
@@ -93,7 +93,7 @@ export const adapter = {
 }
 
 function normalizeUpstreamError(status, body) {
-  // Adapters MUST normalize to AAP error codes — see spec §6
+  // Adapters MUST normalize to VAP error codes — see spec §6
   const err = new Error(body?.error?.message ?? 'upstream error')
   if (status === 429) err.code = 'rate_limited'
   else if (status === 401 || status === 403) err.code = 'invalid_api_key'

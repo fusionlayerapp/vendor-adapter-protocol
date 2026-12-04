@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// AI Adapter Protocol — L2 Mock Vendor Server
+// Vendor Adapter Protocol — L2 Mock Vendor Server
 //
 // In-process HTTP server on an ephemeral port that returns canned responses
 // keyed by (path, method, body-shape). Used by the L2 conformance harness.

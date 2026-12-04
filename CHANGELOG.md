@@ -1,4 +1,10 @@
-# AI Adapter Protocol Changelog
+# Vendor Adapter Protocol Changelog
+
+## Unreleased
+
+### Changed
+- Renamed from "AI Adapter Protocol (AAP)" to "Vendor Adapter Protocol (VAP)" so it no longer collides with the Agent Action Protocol (`fusionlayerapp/aap`). Package `@fusionlayer/vendor-adapter-protocol`, schema `$id` base `https://fusionlayerapp.github.io/vendor-adapter-protocol/`. Protocol id `vendor-adapters/v1` and the wire shapes are unchanged.
+- `node_modules/` is no longer committed.
 
 ## v1.0.0 — 2026-05-09
 

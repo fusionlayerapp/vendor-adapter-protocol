@@ -1,4 +1,4 @@
-# AI Adapter Protocol — Specification v1.0.0
+# Vendor Adapter Protocol — Specification v1.0.0
 
 **Protocol identifier:** `vendor-adapters/v1`
 **Spec version:** `1.0.0`
@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-The AI Adapter Protocol (AAP) defines the canonical runtime boundary between a routing engine and an AI provider. An implementation that conforms to this spec exposes a uniform interface regardless of whether the underlying provider is a commercial API (Anthropic, OpenAI, Google …), a local model (Ollama), a federation layer (OpenRouter), or a bring-your-own adapter (`byo`).
+The Vendor Adapter Protocol (VAP) defines the canonical runtime boundary between a routing engine and an AI provider. An implementation that conforms to this spec exposes a uniform interface regardless of whether the underlying provider is a commercial API (Anthropic, OpenAI, Google …), a local model (Ollama), a federation layer (OpenRouter), or a bring-your-own adapter (`byo`).
 
 The key words MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NOT, RECOMMENDED, MAY, and OPTIONAL in this document are to be interpreted as described in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174).
 

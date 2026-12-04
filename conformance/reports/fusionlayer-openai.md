@@ -6,7 +6,7 @@
 
 **Adapter source location:** `packages/server/src/adapters/openai.js`
 **Repository:** hn2/fusionlayer (private)
-**AAP version conformed to:** v1.0.0
+**VAP version conformed to:** v1.0.0
 **Levels claimed:** L1
 
 ## Levels Passed
@@ -18,7 +18,7 @@ The adapter exports `vendorId: "openai"`, `capabilities` (array), `call` (functi
 | Check | Result | Notes |
 |-------|--------|-------|
 | vendorId in KNOWN\_VENDORS | PASS | `openai` |
-| capabilities declared | PASS | exported as an array of strings, matching AAP's shape |
+| capabilities declared | PASS | exported as an array of strings, matching VAP's shape |
 | call is a function | PASS | |
 | healthCheck is a function | PASS | `openai.js:84` |
 | stream is a function (streaming declared) | PASS | |

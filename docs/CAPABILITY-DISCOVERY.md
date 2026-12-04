@@ -6,7 +6,7 @@ This document specifies how adapters expose their capabilities and how engines d
 
 ## Adapter Capability Export
 
-Every conforming adapter MUST export a `capabilities` property that is an array of capability strings drawn from the AAP capability registry (see [`CAPABILITY-REGISTRY.md`](../CAPABILITY-REGISTRY.md) and [`conformance/capability-registry.json`](../conformance/capability-registry.json)).
+Every conforming adapter MUST export a `capabilities` property that is an array of capability strings drawn from the VAP capability registry (see [`CAPABILITY-REGISTRY.md`](../CAPABILITY-REGISTRY.md) and [`conformance/capability-registry.json`](../conformance/capability-registry.json)).
 
 ```javascript
 export const capabilities = ['streaming', 'tools', 'vision', 'json_mode']

@@ -1,5 +1,5 @@
 {
-  "name": "@fusionlayer/adapter-protocol",
+  "name": "@fusionlayer/vendor-adapter-protocol",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
   "description": "Vendor Adapter Protocol — Normative Specification, Schemas, and Conformance Suite",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fusionlayerapp/adapter-protocol.git"
+    "url": "https://github.com/fusionlayerapp/vendor-adapter-protocol.git"
   },
   "scripts": {
     "validate": "node conformance/validate.js",

@@ -1,6 +1,6 @@
 # Capability Namespace Governance
 
-This document defines the prefix conventions for AAP capability identifiers and how collisions are resolved. For the canonical capability list see [`CAPABILITY-REGISTRY.md`](../CAPABILITY-REGISTRY.md). For full governance rules see [`GOVERNANCE.md` §8](../GOVERNANCE.md#8-capability-namespace-governance).
+This document defines the prefix conventions for VAP capability identifiers and how collisions are resolved. For the canonical capability list see [`CAPABILITY-REGISTRY.md`](../CAPABILITY-REGISTRY.md). For full governance rules see [`GOVERNANCE.md` §8](../GOVERNANCE.md#8-capability-namespace-governance).
 
 ---
 
@@ -8,7 +8,7 @@ This document defines the prefix conventions for AAP capability identifiers and 
 
 ### `fl:` — FusionLayer-official capabilities
 
-Reserved for capabilities defined by the FusionLayer team as part of the AAP core specification. These map 1:1 to the `core.*` entries in the registry.
+Reserved for capabilities defined by the FusionLayer team as part of the VAP core specification. These map 1:1 to the `core.*` entries in the registry.
 
 Examples:
 - `fl:streaming` — adapter supports server-sent chunked output via `stream()`
@@ -20,7 +20,7 @@ New `fl:` capabilities require a spec change (additive or breaking, per `GOVERNA
 
 ### `vendor:` — Vendor-specific capabilities
 
-Capabilities that are meaningful only for a specific AI provider. The format is `vendor:<vendor-id>:<feature>`, where `<vendor-id>` is the canonical AAP vendor identifier (see spec §3).
+Capabilities that are meaningful only for a specific AI provider. The format is `vendor:<vendor-id>:<feature>`, where `<vendor-id>` is the canonical VAP vendor identifier (see spec §3).
 
 Examples:
 - `vendor:openai:json-mode` — OpenAI-specific JSON mode (distinct from `fl:json-mode`)
@@ -30,7 +30,7 @@ Adapter authors implementing the named vendor MAY use these names freely. Author
 
 ### `custom:` — Operator/user-defined capabilities
 
-Capabilities defined by operators deploying AAP-conformant engines or by end users extending their adapter implementations. The format is `custom:<reverse-domain>:<feature>`.
+Capabilities defined by operators deploying VAP-conformant engines or by end users extending their adapter implementations. The format is `custom:<reverse-domain>:<feature>`.
 
 Examples:
 - `custom:com.acme:audit-logging`
@@ -48,7 +48,7 @@ When multiple capabilities share overlapping semantics, the following precedence
 2. **`vendor:` (vendor-specific)** — takes precedence over `custom:` entries with the same semantics. Vendors own their namespace.
 3. **`custom:` (operator/user)** — lowest precedence. First-registered wins among `custom:` entries; duplicate registrations are rejected.
 
-In practice: if you register `custom:com.acme:streaming` and AAP later ships `fl:streaming`, your entry is automatically deprecated and consumers SHOULD migrate to `fl:streaming`.
+In practice: if you register `custom:com.acme:streaming` and VAP later ships `fl:streaming`, your entry is automatically deprecated and consumers SHOULD migrate to `fl:streaming`.
 
 ---
 

@@ -6,7 +6,7 @@
 
 **Adapter source location:** `packages/server/src/adapters/google.js`
 **Repository:** hn2/fusionlayer (private)
-**AAP version conformed to:** v1.0.0
+**VAP version conformed to:** v1.0.0
 **Levels claimed:** L1
 
 ## Levels Passed
@@ -18,7 +18,7 @@ The adapter exports `vendorId: "google"`, `capabilities` (array), `call` (functi
 | Check | Result | Notes |
 |-------|--------|-------|
 | vendorId in KNOWN\_VENDORS | PASS | `google` |
-| capabilities declared | PASS | exported as an array of strings, matching AAP's shape |
+| capabilities declared | PASS | exported as an array of strings, matching VAP's shape |
 | call is a function | PASS | |
 | healthCheck is a function | PASS | `google.js:101` |
 | stream is a function (streaming declared) | PASS | |
