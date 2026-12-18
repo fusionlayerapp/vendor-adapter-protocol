@@ -1,6 +1,6 @@
 # Vendor Adapter Protocol (VAP)
 
-> **Status:** v1.0.0 — stable. Extracted from [hn2/fusionlayer](https://github.com/hn2/fusionlayer) and frozen here as the public spec.
+> **Status:** archived 2026-12-18, not maintained. v1.0.0 was published as a draft standard, but no implementation conforms at every level and there are no outside adopters. For cross-vendor tool and model plumbing, use the Model Context Protocol (https://modelcontextprotocol.io) or the vendors' own SDKs.
 
 The Vendor Adapter Protocol is an open specification for normalizing AI provider APIs — commercial vendors, local models, federation layers, and bring-your-own adapters — into a single canonical request/response shape. It enables tools to route across providers without per-vendor code, and lets implementers self-certify conformance.
 
