@@ -4,7 +4,9 @@ Public list of claimed VAP-conformant adapters. To claim conformance: open a PR 
 
 | Adapter | Maintainer | Versions tested | Levels | Report | Last verified |
 |---|---|---|---|---|---|
-| FusionLayer / OpenRouter | hn2/fusionlayer | VAP v1.0.0 | L1, L2 | [conformance/reports/fusionlayer-openrouter.md](conformance/reports/fusionlayer-openrouter.md) | 2026-05-16 |
-| FusionLayer / Anthropic | hn2/fusionlayer | VAP v1.0.0 | L1 | [conformance/reports/fusionlayer-anthropic.md](conformance/reports/fusionlayer-anthropic.md) | 2026-05-16 |
-| FusionLayer / OpenAI | hn2/fusionlayer | VAP v1.0.0 | L1 | [conformance/reports/fusionlayer-openai.md](conformance/reports/fusionlayer-openai.md) | 2026-05-16 |
-| FusionLayer / Google | hn2/fusionlayer | VAP v1.0.0 | L1 | [conformance/reports/fusionlayer-google.md](conformance/reports/fusionlayer-google.md) | 2026-05-16 |
+| FusionLayer / OpenRouter | FusionLayer (private implementation) | VAP v1.0.0 | L1, L2 (partial; see note) | not published | 2026-11-10 |
+| FusionLayer / Anthropic | FusionLayer (private implementation) | VAP v1.0.0 | L1 (partial; see note) | not published | 2026-11-10 |
+| FusionLayer / OpenAI | FusionLayer (private implementation) | VAP v1.0.0 | L1 (partial; see note) | not published | 2026-11-10 |
+| FusionLayer / Google | FusionLayer (private implementation) | VAP v1.0.0 | L1 (partial; see note) | not published | 2026-11-10 |
+
+Note: no listed adapter passes every level. Detailed reports were removed on 2026-12-18 because they described a private implementation; the repository is being archived (see README).
