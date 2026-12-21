@@ -109,14 +109,14 @@ Exit code 0 = all L3 tests passed. Exit code 1 = one or more failures.
 
 | Test | Description | Expected |
 |------|-------------|----------|
-| L3-G-01 | Minimal call | `200`, `candidates[0].content.parts[0].text` present |
-| L3-G-02 | Multi-turn via `contents` array | `200`, assistant responds in context |
-| L3-G-03 | Tool use — `tools` array | `200`, `functionCall` in response |
+| L3-G-01 | Minimal call | `200`, `output_text` or `steps` `model_output` text present |
+| L3-G-02 | Multi-turn via `previous_interaction_id` | `200`, assistant responds in context |
+| L3-G-03 | Tool use — `tools` array | `200`, `function_call` step in response |
 | L3-G-04 | Streaming | Server-sent events stream opens and closes |
 | L3-G-05 | Vision — inline base64 image | `200`, assistant describes image |
-| L3-G-06 | JSON mode — `responseMimeType: application/json` | `200`, response is valid JSON |
+| L3-G-06 | JSON mode — `response_format` | `200`, response is valid JSON |
 
-**Cost estimate:** ~$0.0005 per run using `gemini-2.0-flash`.
+**Cost estimate:** billed per token at the `gemini-4-neon` paid-tier rate published at ai.google.dev/gemini-api/docs/pricing; thinking tokens are billed.
 
 ---
 
@@ -134,7 +134,7 @@ Exit code 0 = all L3 tests passed. Exit code 1 = one or more failures.
 | L3-R-04 | Streaming | SSE stream opens and closes with `[DONE]` |
 | L3-R-05 | Vision — image in messages | `200`, assistant describes image |
 
-**Cost estimate:** ~$0.001 per run using `google/gemini-flash-1.5`.
+**Cost estimate:** depends on the Google model id chosen from the OpenRouter catalog; check OpenRouter pricing before running.
 
 **Notes:** OpenRouter proxies multiple vendors. Use the `X-OR-Custom-Header: fusionlayer-conformance` header in test calls to enable request tracing in OpenRouter dashboard.
 
